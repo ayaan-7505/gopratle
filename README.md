@@ -1,5 +1,7 @@
 # Event Requirement Posting System
 
+Live Link:-https://gopratle1.vercel.app/
+
 A full-stack application built with Next.js (frontend) and Node.js + Express + MongoDB (backend) for posting and managing event staffing requirements across three categories: Event Planners, Performers, and Crew.
 
 ## 📋 Project Overview
